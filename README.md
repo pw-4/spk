@@ -1,1 +1,7 @@
 ![spk](title.png)
+# [スーパーカオスカート](https://pw-4.github.io/spk) , [@]() || [pw-4](https://github.com/pw-4)
+## [ダウンロードはこちらから-Download here]() , [対応OS]()
+### 制作:[tasuraringu](https://github.com/tasura-tr)
+情報:[wiki]() , [動画]()
+コミュニティ:[spkコミュ]() , [ダッシュボード]()
+[?]() , [スーパーカオスカートとは?]() || [License](https://github.com/pw-4/spk/tree/main?tab=License-1-ov-file)
