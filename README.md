@@ -1,5 +1,5 @@
 ![spk](title.png)
-# [スーパーカオスカート](https://pw-4.github.io/spk)|| [pw-4](https://github.com/pw-4)  
+# [スーパーカオスカート](https://pw-4.github.io/spk)　|| [pw-4](https://github.com/pw-4)  
 ## [ダウンロードはこちらから-Download here]() , [対応OS](https://github.com/pw-4/spk/blob/main/docs/Supported-OS.md)  
 制作:[tasuraringu](https://github.com/tasura-tr)  
 情報:[wiki](https://github.com/pw-4/spk/wiki) , [動画]()  
