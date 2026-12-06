@@ -7,4 +7,4 @@
 [?]() , [スーパーカオスカートとは?]() || [License](https://github.com/pw-4/spk/tree/main?tab=License-1-ov-file)
 
 ## 2026/1/30
-## 公開予定(予定)
+公開予定(予定)
